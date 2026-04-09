@@ -5,4 +5,4 @@ Soy un chico curioso pero tampoco tanto, pocas cosas me logran atraer o llenarme
 Si alguien esta leyendo esto le deseo que sea feliz
 
 
-<img src="https://github.com/user-attachments/assets/3de2427f-4776-46fe-bdb0-d4c3fd8eb594" width="700">
+<img src="https://github.com/user-attachments/assets/3de2427f-4776-46fe-bdb0-d4c3fd8eb594" width="400">
